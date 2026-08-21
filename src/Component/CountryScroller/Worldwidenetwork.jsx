@@ -22,7 +22,7 @@ const Worldwidenetwork = () => {
 
   return (
     <>
-      <section className="relative h-screen overflow-hidden">
+      <section className="relative h-full overflow-hidden">
         {/* Background Video */}
         <video
           autoPlay
